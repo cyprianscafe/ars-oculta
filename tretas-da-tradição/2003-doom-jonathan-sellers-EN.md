@@ -1,10 +1,8 @@
-# Notes from the archivist & introduction to this mess
+# Notes from the archivist & context of the whole mess
 
 ### Who is Jonathan Sellers?
 
-Besides being one of my favourite figures in online occult culture, Jonathan Sellers was the founder of _Antiquities of the Illuminati_, an online research group, mailing list, and website dedicated to the history of Western Esotericism, Freemasonry, Rosicrucianism, and Aleister Crowley’s philosophy of Thelema.
-
-In the late 90s and early 2000s, Sellers was a prolific content creator and archivist in these circles. He took himself and his work very seriously-as evidenced by the trademark symbol next to Antiquities of the Illuminati™ and his disdain for "cheap Angelfire pages." Same.
+Besides being one of my favourite figures in online occult culture, Jonathan Sellers was the founder of _Antiquities of the Illuminati_, an online research group, mailing list, and website dedicated to the history of Western Esotericism, Freemasonry, Rosicrucianism, and Aleister Crowley’s philosophy of Thelema. In the late 90s and early 2000s, Sellers was a prolific content creator and archivist in these circles. He took himself and his work very seriously-as evidenced by the trademark symbol next to Antiquities of the Illuminati™ and his disdain for "cheap Angelfire pages." Same.
 
 ### Timeline of the mess
 
@@ -12,19 +10,21 @@ In the late 90s and early 2000s, Sellers was a prolific content creator and arch
 Sellers mentions an "offending personality" who disrupted his mailing list around September 2001. In the highly charged post-9/11 atmosphere, online forums were rife with flame wars. I wish I wasn't literally a toddler so I could have seen it with my very own eyes... Anyway, this unnamed individual allegedly caused chaos on Sellers’ list, and when Sellers tried to moderate them, the person pushed back, calling Sellers a "jaded hippy" kek
 
 - **The Summer 2002 "Censure"**    
-Disgusted by this behavior, Sellers teamed up with a group of other prominent online occultists. In June 2002, they drafted and signed a formal "petition/censure instrument." Essentially, it was a block-and-ban lis of Ye Olde Internete, a formal declaration by a group of elders stating that this "offending personality" was a persona non grata in their community.
+Disgusted by this behavior, Sellers teamed up with a group of other prominent online occultists. In June 2002, they drafted and signed a formal "petition/censure instrument." Essentially, it was a block-and-ban lis of Ye Olde Internets, a formal declaration by a group of elders stating that this "offending personality" was a _persona non grata_ in their community.
 
-- **The Broken Oaths and Slur-Filled Emails**  
-This is where the gossip gets juicy. After the censure, the targeted individual didn’t take it lying down. They retaliated by breaking a confidence or an "oath" of privacy between "two grown men." The offender leaked private information about Sellers’ personal life and bombarded him with incredibly hostile, toxic emails. Sellers notes he was condemned as being "unemployed, sick, with no sexual equipment, no manhood, a leech, sitting in the dark all the time, etc." Again, same.
+- **Slur-Filled Emails**  
+After the censure, the targeted individual didn’t take it lying down. They retaliated by breaking a confidence or an "oath" of privacy between "two grown men." The offender leaked private information about Sellers’ personal life and bombarded him with incredibly hostile, toxic emails. Sellers notes he was condemned as being "unemployed, sick, with no sexual equipment, no manhood, a leech, sitting in the dark all the time, etc." Again, same.
 
 - **The 2003 Cross-Posting Drama**  
 The catalyst for this specific document happened in 2003. Someone (either the original offender or an ally) took the private details of this 2002 censure and posted them on a completely unrelated, public mailing list that had nothing to do with Thelema. Sellers was furious about the bad PR, fearing that public exposure would make the general public conflate Thelema with dangerous cults or Satanism.
 
-In 2003, the occult world was transitioning from secretive, physical lodges to open internet forums. Figures like Sellers tried to maintain the rigid, hierarchical structure of traditional secret societies (using words like Brethren, Oaths, and Censure) on platforms like Yahoo! Groups, where they ultimately had very little actual control over information. Sellers’ rant about how "image is everything" reflects a real worry among 2000s occultists about how they were perceived by a post-Satanic Panic public. They were terrified of being lumped in with "edgelord" Satanists or being exposed to the secular world as fragile egoists. Wish they would still keep that in mind nowadays.
+In 2003, the occult world was transitioning from secretive physical lodges to internet forums. Figures like Sellers tried to maintain the rigid structure of traditional secret societies (using words like Brethren, Oaths, and Censure) on platforms like Yahoo! Groups, where they ultimately had very little actual control over information. Sellers’ rant about how "image is everything" reflects the concern among 2000s occultists about how they were perceived by a post-Satanic Panic public. They were terrified of being lumped in with edgelord Satanists or being exposed to the secular world as fragile egoists. Wish they would still keep that in mind nowadays.
 
 ### Why are you archiving this shit?
 
 Squabbles are part of human life. Human life is a great key to understand religion. Get it?
+
+—B.Z.
 
 ---
 
@@ -103,7 +103,7 @@ From Morals and Dogma, Chapter 28, pp. 721-724, we find the following:
   ### Dados de Arquivo
   - **Formato do Material:** Texto Íntegro
   - **Linhagem/Tradição:** Thelema
-  - **Período Histórico:** Século XXI (2005)
+  - **Período Histórico:** 2005
   - **Autor:** Jonathan Sellers
   - **Origem:** _Antiqillum_
   - **Idioma Original:** Inglês
@@ -112,7 +112,6 @@ From Morals and Dogma, Chapter 28, pp. 721-724, we find the following:
 
   ### Conexões e Busca
   - **Categoria Secundária:** Sociologia da Religião, História do Ocultismo Moderno, Antropologia Digital
-  - **Tópicos Transversais:** 
   - **Tags Principais:** Jonathan Sellers, Antiquities of the Illuminati, Greater Thelema, NewAeon Golden Dawn, Albert Pike, Albert Mackey, Morals and Dogma, Aleister Crowley, On Duty, Juramento, Obrigação, Quebra de Confiança, Maçonaria Teorética, Angelfire
   - **Tags Adicionais:** Yahoo Groups, Usenet, História da Internet, Drama de Fórum, Cultura de Flares, Ocultismo Digital, Sociologia da Internet, Práticas de Banimento, Sigilo Iniciático, Anos 2000
 
