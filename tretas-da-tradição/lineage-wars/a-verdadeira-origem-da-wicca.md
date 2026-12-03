@@ -1,7 +1,7 @@
 <div align="center"> 
   
 <sub>**Cadeia Lógica do Ego Oculto:**   
-_O mago compra um pedaço de papel velho_ ──> _O mago se torna um bispo gnóstico_ ──> _Ergo, o mago agora é dono da Wicca. Woohoo!_</sub>
+_O mago compra um pedaço de papel velho_ -> _O mago se torna um bispo gnóstico_ -> _Ergo, o mago agora é dono da Wicca. Woohoo!_</sub>
 
 </div>
 
