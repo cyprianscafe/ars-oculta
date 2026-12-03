@@ -34,3 +34,22 @@ I retain the copyright on all my lectures and writings which I have created for 
 
 yours in the Earth Mother,   
 Isaac Bonewits
+
+---
+
+<details>
+  <summary>Tags e outras nerdices (in Portuguese)</summary>
+  
+  ### Dados de Arquivo
+  - **Formato do Material:** Mailing list
+  - **Linhagem/Tradição:** Neodruidismo
+  - **Período Histórico:** 1996
+  - **Autor:** **Isaac Bonewits**
+  - **Origem:** _alt.pagan_
+  - **Idioma Original:** Inglês
+  - **Região:** Estados Unidos
+
+<sub>💬 *Gostaria de ver um texto específico traduzido ou catalogado por aqui? Pedidos de tradução e buscas de fontes estão sempre abertos! Envie sua sugestão no meu [Ask Box (Cyprian's Cafe)](https://cyprianscafe.tumblr.com/askme).*</sub>   
+<sub>📧 *Se você quiser ler este texto no idioma original, ou qualquer outro texto de meus repositórios, arquivos ou blogs, envie um e-mail para: contatocyprianscafe@gmail.com*</sub>
+  
+</details>
