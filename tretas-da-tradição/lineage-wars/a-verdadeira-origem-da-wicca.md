@@ -5,13 +5,13 @@ _O mago compra um pedaço de papel velho_ -> _O mago se torna um bispo gnóstico
 
 </div>
 
-### O Contexto: As "Guerras de Linhagem" dos Anos 1980
+### Notas da arquivista
 
-Para entender a pérola que você está prestes a ler, precisamos voltar para a década de 1980 — a era de ouro do drama no ocultismo ocidental pré-internet em massa.
+Para entender a pérola que você está prestes a ler, precisamos voltar para a década de 1980, a era de ouro do drama no ocultismo ocidental pré-internet e quando a cocaína ainda era de boa qualidade. 
 
-Até os anos 70, a Wicca ainda surfava muito na onda do mito fundador de Gerald Gardner: a ideia de que ela era a sobrevivência linear e ininterrupta de um culto pagão matriarcal e pré-cristão que operava às escondidas na Europa (o famoso mito da "Religião Antiga"). Só que nos anos 80, a bolha estourou. Historiadores sérios e os próprios praticantes começaram a perceber e a provar que a Wicca era, na verdade, uma colcha de retalhos genial que Gardner costurou nos anos 1940 e 1950, misturando folclore, Maçonaria e muito material kibado descaradamente de Aleister Crowley.
+Até os anos 70, a Wicca ainda surfava muito na onda do mito fundador de Gerald Gardner: a ideia de que ela era a sobrevivência linear e ininterrupta de um culto pagão matriarcal e pré-cristão que operava às escondidas na Europa (o famoso mito da "Religião Antiga"). Só que nos anos 80, a bolha estourou. Historiadores sérios e os próprios praticantes começaram a perceber e a provar que a Wicca era, na verdade, uma colcha de retalhos que Gardner costurou nos anos 1940 e 1950, misturando folclore, Maçonaria e muito material kibado descaradamente do Crowley.
 
-Quando o véu do mito caiu, o caos se instalou. De um lado, surgiam as correntes da Wicca Feminista e Diânica, que queriam chutar o elemento masculino e focar apenas na Deusa. Do outro, ordens mágicas tradicionais (como a O.T.O.) olhavam para a Wicca e pensavam: *"Ei, vocês são só um bando de copycats usando os rituais que Crowley escreveu, mas sem pagar os direitos autorais espirituais"*.
+Quando o véu do mito caiu, o caos se instalou. De um lado, surgiam as correntes da Wicca Feminista e Diânica, que queriam chutar o elemento masculino e focar apenas na Deusa. Do outro, ordens mágicas tradicionais (como a O.T.O.) olhavam para a Wicca e pensavam: *"Ei, vocês são só um bando de copycats usando os rituais que Crowley escreveu"*.
 
 As "Guerras de Linhagem" eram essencialmente disputas de ego disfarçadas de teologia. Grupos esotéricos competiam para ver quem tinha o "documento original" mais antigo, a linhagem de iniciação mais pura ou a autoridade espiritual legítima para ditar as regras do parquinho ocultista. Era o ápice do *"meu mestre secreto é mais real que o seu"*.
 
@@ -19,11 +19,11 @@ As "Guerras de Linhagem" eram essencialmente disputas de ego disfarçadas de teo
 
 O autor dessa delícia é ninguém menos que **Allen H. Greenfield**. Se você frequentou fóruns, listas de e-mail ou os confins da *Web 1.0* no início dos anos 2000, as chances de ter esbarrado no nome dele são altas. Greenfield é uma figura folclórica no meio ocultista norte-americano. Ele é bispo gnosticista (consagrado por Michael Bertiaux, outra figura lendária e excêntrica do esoterismo) e já foi membro graduado da O.T.O.
 
-Greenfield ficou amplamente conhecido nos primórdios da internet por manter um site completamente caótico e desorganizado, daqueles com design saído direto de 1997, onde ele misturava teses sobre magia sexual com ufologia e teorias de conspiração. Ele é o autor de livros como *Secret Rituals of the Men in Black*, onde defende com toda a seriedade do mundo que os "Homens de Preto" dos avistamentos de OVNIs são, na verdade, entidades que podem ser contatadas através de cifras cabalísticas e magia ceremonial.
+Greenfield ficou amplamente conhecido nos primórdios da internet por manter um site completamente caótico e desorganizado, onde ele misturava teses sobre magia sexual com ufologia e teorias de conspiração. Ele é o autor de livros como *Secret Rituals of the Men in Black*, onde defende com toda a seriedade do mundo que os Homens de Preto dos avistamentos de OVNIs são, na verdade, entidades que podem ser contatadas através de cifras cabalísticas e magia ceremonial. Groannnn.
 
-Com uma personalidade assumidamente excêntrica e um gosto peculiar por holofotes e polêmicas, nosso amigo Greenfield escreveu o texto a seguir logo após conseguir comprar o pergaminho original da carta patente que Crowley tinha dado a Gardner na década de 40. Para Greenfield, ter esse pedaço de papel na parede do seu porão significava, magicamente, que ele tinha o poder espiritual de "revogar a licença" da Wicca e trazê-la de volta para os braços da O.T.O. 
+Com uma personalidade assumidamente excêntrica e um gosto peculiar por holofotes e polêmicas, nosso amigo schizo Greenfield escreveu o texto a seguir logo após conseguir comprar o pergaminho original da carta patente que Crowley tinha dado a Gardner na década de 40. Para Greenfield, ter esse pedaço de papel na parede do seu porão significava, magicamente, que ele tinha o poder espiritual de "revogar a licença" da Wicca e trazê-la de volta para os braços da O.T.O. Ah, se apenas fosse verdade... I wish!
 
-Acomode-se na cadeira e divirta-se com o texto abaixo. É pura suco de suco de ego esotérico oitentista.
+—B.Z.
 
 ---
 
@@ -129,7 +129,7 @@ Se a Carta Patente que Crowley emitiu para Gardner é, de fato, a autoridade sob
   ### Dados de Arquivo
   - **Formato do Material:** Devaneios...
   - **Linhagem/Tradição:** Thelema, Neopaganismo / Wicca Gardneriana e Gnosticismo Moderno
-  - **Autor:** Allen H. Greenfield (Tau Allen Greenfield)
+  - **Autor:** **Allen H. Greenfield** (Tau Allen Greenfield)
   - **Origem:** _A True History of Witchcraft_, 1992
   - **Idioma Original:** Inglês
   
@@ -138,9 +138,6 @@ Se a Carta Patente que Crowley emitiu para Gardner é, de fato, a autoridade sob
   - **Solicitado por:** As vozes da minha cabeça
   - **Status do Texto:** Traduzido integralmente (Concluído)
   - **Shelfmark ID:** WMA-TDT-001
-
-  ### Conexões e Busca
-  - **Tópicos Transversais:** Disputas de Linhagem (Lineage Wars)
 
 <sub>💬 *Gostaria de ver um texto específico traduzido ou catalogado por aqui? Pedidos de tradução e buscas de fontes estão sempre abertos! Envie sua sugestão no meu [Ask Box (Cyprian's Cafe)](https://cyprianscafe.tumblr.com/askme).*</sub>
   
