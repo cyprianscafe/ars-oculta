@@ -12,7 +12,7 @@ Sherwin chegou a escrever uma breve nota editorial para celebrar a nova fase da 
 >
 >Desejo a ele e a seus colegas muito sucesso nesta nova empreitada. Todo poder a *The New Equinox*. Com o apoio de vocês, ela viverá para sempre.
 >
->—<b>Ray Sherwin</b>"
+><sub>—<b>Ray Sherwin</b>
 
 Não chegou a viver para sempre - exceto, talvez, em arquivos. É por isso que tenho o prazer de anunciar que, nesta pasta, reunirei e traduzirei diversos artigos - incluindo republicações de edições anteriores, trechos de obras de nomes consagrados do ocultismo e textos inéditos.
 
