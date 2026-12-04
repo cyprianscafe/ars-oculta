@@ -28,7 +28,7 @@ Karl Johannes Germer faleceu em 1962 e.v. sem ter previsto um sucessor como O.H.
   ### Dados de Arquivo
   - **Formato do Material:** Boletim de loja
   - **Linhagem/Tradição:** O.T.O
-  - **Período Histórico:** 1997
+  - **Período Histórico:** 1977
   - **Autor:** **Grady McMurtry**
   - **Origem:** _O.T.O. Newseltter I:2_
   - **Idioma Original:** Inglês
