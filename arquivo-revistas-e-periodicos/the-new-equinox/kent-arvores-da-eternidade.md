@@ -64,7 +64,6 @@ Uma lista de tais títulos poderia ser facilmente compilada aqui, mas esta abord
   
   ### Dados de Arquivo
   - **Formato do Material:** Artigo
-  - **Período Histórico:** 
   - **Autor:** **Jake Stratton-Kent**
   - **Origem:** _The New Equinox, VI:2_
   - **Idioma Original:** Inglês
