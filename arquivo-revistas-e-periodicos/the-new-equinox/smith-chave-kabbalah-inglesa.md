@@ -48,7 +48,7 @@ Portanto, esta página do *Liber Al* não apenas afirma que existe uma chave ocu
   ### Dados de Arquivo
   - **Formato do Material:** Artigo
   - **Autor:** **Carol Smith**
-  - **Manuscrito de Origem:** _The New Equinox, Issue III_
+  - **Manuscrito de Origem:** _The New Equinox, V:III_
   - **Idioma Original:** Inglês
 
 <sub>💬 *Gostaria de ver um texto específico traduzido ou catalogado por aqui? Pedidos de tradução e buscas de fontes estão sempre abertos! Envie sua sugestão no meu [Ask Box (Cyprian's Cafe)](https://cyprianscafe.tumblr.com/askme).*</sub>   
