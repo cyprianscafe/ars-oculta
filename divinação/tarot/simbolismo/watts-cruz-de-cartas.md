@@ -1,0 +1,89 @@
+<h1 align="center">✧ A Cruz de Cartas ✧</h1>
+
+<p align="center"><sub>por <b>Alan Watts</b></sub></p>
+
+Diz-se que os baralhos foram criados pelos antigos para esconder um segredo, algo que aqueles que não estivessem a par da situação jamais pensariam em procurar. Afinal, os caçadores de heresias são pessoas de mentalidade séria, que jamais imaginariam buscar algo de natureza religiosa em um jogo. É curioso pensar em como os homens apostaram, lutaram e mataram uns aos outros por causa desses símbolos misteriosos; e é interessante imaginar se aquele que ostenta a mais perfeita "cara de pôquer" não ficaria, ao menos um pouco, abalado ao descobrir que, ao jogar por dinheiro, estava manuseando emblemas tão sagrados quanto a cruz, o cálice e a coroa de espinhos. Provavelmente não, pois os homens já cometeram atrocidades em nome de símbolos cuja santidade eles próprios reconheciam. No entanto, não é menos estranho que a mente puritana veja nos naipes de ouros, espadas, copas e paus os símbolos do vício, a serem evitados em todos os momentos e, sobretudo, aos domingos.
+
+Hoje em dia, os formatos dos baralhos são muito diferentes do Tarô original, mas um baralho moderno comum não deixa de ter significado, mesmo que esse significado não seja exatamente o mesmo que se pretendia originalmente. Não sei o que era aquilo, mas o significado essencial de um símbolo é o que ele representa para cada pessoa individualmente. Portanto, a interpretação que apresento aqui não é fruto de uma pesquisa acadêmica, mas sim da minha própria intuição; não pretendo, de forma alguma, que ela seja "a" interpretação definitiva. Assim como a famosa Topsy, a ideia "simplesmente surgiu" quando separei os quatro naipes do baralho e comecei a me perguntar do que se tratava. Diz-se que "os caminhos do Uno são tão numerosos quanto as vidas dos homens"; e, ao debruçar-me sobre o símbolo em si, levei em conta as muitas interpretações possíveis que poderiam ser atribuídas a ele. Seja como for, começamos dispondo as cartas em formato de cruz, da seguinte maneira:
+
+```text
+                               DIAMONDS
+                                  2
+                                  3
+                                  4
+                                  5
+                                  6
+                                  7
+                                  8
+                                  9
+                                 10
+                                Knave
+                                Queen
+                                Ki ng
+   C                            A c e                            H
+   L                    K Q K A       A K Q K                    E
+   U 2 3 4 5 6 7 8 9 10 n u i c   ?   c i u n 10 9 8 7 6 5 4 3 2 A
+   B                    a e n e       e n e a                    R
+   S                    v e g   A c e   g e v                    T
+                        e n     Ki ng     n e                    S
+                                Queen
+                                Knave
+                                 10
+                                  9
+                                  8
+                                  7
+                                  6
+                                  5
+                                  4
+                                  3
+                                  2
+                                SPADES
+```
+ 
+ <sub>[NDLT: Não estou a fim de traduzir isso de um jeito que mantenha o formato original. Peço desculpas! Mas "_Ace_" = Ás, "_King_" = Rei, "_Queen_" = Dama, "_Knave_" Valete; "_Diamonds_" = Ouros, "_Spades_" = Espadas, "_Clubs_" = Copas e "_Hearts_" = Paus".]
+
+ Ao Norte estão Ouros, ao Sul Espadas, ao Leste Copas e ao Oeste Paus, correndo para dentro, para o centro, dos dois até o Ás. A primeira questão era decidir o significado dos quatro naipes, e imediatamente os quatro elementos Fogo, Terra, Água e Ar se sugeriram juntamente com as quatro faculdades da mente humana, Intuição, Sensação, Sentimento e Intelecto. Mas qual pertencia a qual? Ficou imediatamente óbvio que Espadas pertencia à Terra e Copas ao Sentimento. A sensação é o caminho pelo qual recebemos nossas impressões das coisas materiais e, portanto, isso foi concedido à Terra e às Espadas. O sentimento é uma faculdade feminina passiva, geralmente pouco desenvolvida nos homens; Falamos de 'intuição feminina', mas, em geral, nos referimos ao sentimento feminino – uma certa sensibilidade aos valores emocionais, às 'atmosferas' psicológicas e às situações que geram sentimentos, em que os homens tendem a ser 'lentos para entender'. Foi então decidido colocar os Corações e os Sentimentos sob o elemento feminino da Água – aquela substância passiva que sempre cede, mas nunca pode ser derrotada. Em frente a Copas temos Paus, e não foi fácil decidir se Fogo ou Ar deveriam ser chamados de opostos de Água. O Fogo e a Água são hostis, mas o Ar e a Água são criativos, pois no início 'o espírito de Deus movia-se sobre a face das águas' e, 'a menos que um homem nasça da água e do espírito, ele não pode entrar no reino de Deus'. Decidiu-se, portanto, tornar a figura harmoniosa em vez de hostil, considerando os quatro naipes como complementos e não como opostos. Assim como o Ar complementa a Água sendo o agente ativo que moldou a substância passiva nas formas de ondas. O Pensamento ou Intelecto, como o Ar, foi colocado em oposição ao Sentimento, como a Água. O sentimento é passivo, mas o intelecto – uma qualidade masculina – é ativo e muitas vezes agressivo e, portanto, pertence apropriadamente a lubs. A Intuição e o Fogo continuam a ser classificados com Ouros, pois a intuição é a faculdade espiritual que complementa a Sensação, a faculdade sensual ou material. O fogo não é hostil à Terra, mas a sua leveza (em ambos os sentidos) complementa a escuridão e o peso do solo. Para os filósofos budistas, o diamante (_vajra_) é o símbolo da consciência espiritual devido à sua força e clareza luminosa. Já foi dito que “um diamante é um pedaço de carvão que aderiu ao seu trabalho”, sendo aquele que resulta do fogo intenso trabalhando sobre o carbono negro. Portanto os quatro naipes são entendidos da seguinte forma:
+
+**Ouros** (Fogo e Intuição) – **Espadas** (Terra e Sensação)   
+**Copas** (Água e Sentimento) – **Paus** (Ar e Intelecto)
+
+Mas e quanto ao restante da figura? Observamos uma progressão de números e cartas da corte, indo da extremidade de cada braço da cruz em direção ao centro — quatro vias de aproximação à Divindade, aqui representada por um ponto de interrogação, visto que Ela permanece desconhecida. Correspondendo a quatro faculdades, os hindus conceberam quatro tipos de ioga para despertar, no ser humano, a compreensão de sua união com Brahman, o Eu do Universo: _karma ioga_, o caminho da Ação; _bhakti ioga_, o caminho da Devoção; _gnana ioga_, o caminho do Intelecto; e _raja ioga_, o caminho para o desenvolvimento das faculdades superiores da Intuição. Contudo, nota-se que, em nossa figura, cada caminho segue um padrão semelhante, estruturado da seguinte forma:
+
+**2 3 4 5 6 7 8 9 10 Valete Dama Rei Ás**
+
+A Progressão mostra, entre outras coisas, cada estágio do caminho do homem rumo à iluminação suprema, desde a criança e o primitivo até o sábio. Dos 2 aos 10 anos, o caminho parece estar retrocedendo, como ficará evidente em breve, pois muitas vezes parece que o homem civilizado está mais distante da espiritualidade do que a criança e o ser primitivo. Na realidade, isso não é verdade, pois na parábola do Filho Pródigo é o filho pródigo por quem o novilho cevado é morto, e não o filho fiel, pois é preciso estar separado da união com o Pai para poder realmente apreciá-la. Adaptando uma frase de Kipling: "_Não conhece a União quem conhece apenas a União_".
+
+A Progressão mostra, entre outras coisas, cada estágio do caminho do homem rumo à iluminação suprema, desde a criança e o primitivo até o sábio. Dos 2 aos 10 anos, o caminho parece estar retrocedendo, como ficará evidente em breve, pois muitas vezes parece que o homem civilizado está mais distante da espiritualidade do que a criança e o ser primitivo. Na verdade, isso não é verdade, pois na parábola do Filho Pródigo é o filho pródigo por quem o novilho cevado é morto, e não o filho fiel, pois é preciso estar separado da união com o Pai para poder realmente apreciá-la. Adaptando uma frase de Kipling: "Não conhece a União quem conhece apenas a União".
+
+Começamos com o 2, pois com cada uma das quatro faculdades, a primeira coisa da qual temos consciência, o próprio fundamento da nossa experiência, é a diferença entre aquilo que chamamos de nosso eu e aquilo que não é o eu, entre aquilo que chamamos de 'eu' e o universo exterior. Esse é o primeiro de todos os pares de opostos que compõem a vida: o subjetivo e o objetivo. Mas essas duas coisas não existem em nossa consciência sem um terceiro fator, a saber, a relação entre elas, que é mostrada pelo 3. Essa relação pode ser de atração ou repulsão, de amor ou medo, ou de equilíbrio entre os dois, o que chamamos de indiferença. Sem a trindade, a dualidade não tem mais significado do que homem e mulher sem filhos, e a menos que haja uma relação entre nós e o universo, não podemos ter consciência de nossa existência – na verdade, poderíamos nem mesmo existir. Diante de certas coisas no universo, reagimos com amor ou atração; diante de outras, com medo ou repulsão. Isso é tão natural quanto o fato de o fogo nos aquecer e o gelo nos resfriar.
+
+Mas é aqui que as dificuldades começam, pois o ser humano não se limita a essa reação básica diante da vida. Não se trata apenas de gostar de algumas coisas e não gostar de outras; O ser humano também já definiu seus sentimentos quanto ao estado de gostar e não gostar, e assim, do estágio 3, passamos para o 4. Este estágio marca o início da autoconsciência e da civilização, pois o homem se apega ao amor ou à afeição e deseja ter ao seu redor apenas as coisas no universo que despertam atração. Ao mesmo tempo, ele passa a temer o próprio medo, pois este lhe causa vergonha, representando uma ameaça ao seu orgulho e à sua autoestima. Contudo, isso não elimina o medo; apenas acrescenta um medo sobre o outro. Assim, tão logo o ser humano se torna autoconsciente, desenvolve autoestima e passa a ter plena consciência de suas reações, ele começa a tentar interferir nos processos de sua própria alma. É a isso que chamamos de civilização. Ele já não se contenta em ser o ser primitivo que simplesmente ama e teme as coisas, sem sentir vergonha e sem refletir mais sobre isso. Agora, ele sente a necessidade de controlar suas reações, moldando-as de acordo com um padrão preestabelecido de desenvolvimento de caráter. O medo deve ser banido de seu vocabulário, e o chamado "amor" deve ser cultivado sob rótulos como ambição ou felicidade. Mas essa interferência nos processos naturais da alma (os psicólogos chamam isso de repressão) nos afasta cada vez mais das realidades básicas, precipitando-nos numa espécie de perseguição sem fim. Tal como os cães que tentam apanhar o próprio rabo, os gatos que correm atrás da própria sombra e os lunáticos que tentam erguer-se pelos próprios cintos, os homens tentam fazer de si mesmos aquilo que pensam que deveriam ser – uma forma de autoengano que sofre duros choques quando a superfície da civilização é removida. Essa regressão das realidades básicas é representada pelas cartas de 4 a 10, sendo esta última o ponto em que o homem se esqueceu completamente de sua união com a vida, em que sua autoconsciência atingiu o estágio de isolamento absoluto e em que ele está irremediavelmente perplexo com o que os chineses chamam de "as dez mil coisas" - ou os múltiplos e aparentemente separados e caóticos objetos e eventos do universo.
+
+Este é o momento de crise na evolução humana. O homem torna-se agudamente consciente de sua infelicidade e insuficiência e percebe, com toda a propriedade, que ele é um Valete. O que ele deve fazer a esse respeito? Observe a carta seguinte, a Rainha — o princípio feminino e passivo — e, se olhar com atenção, verá que cada uma das quatro Rainhas segura uma flor aberta. Os Valetes empunham espadas, lanças e adagas, emblemas de sua hostilidade à vida da qual se distanciaram, mas a flor, aberta tanto ao sol quanto à chuva, é o símbolo da aceitação. O Valete afastou-se da vida por meio de seu orgulho e de uma moralidade falsa, ao combater os processos naturais da alma e tentar aparentar ser maior do que realmente é. ("Quem de vós, por mais que se preocupe, pode acrescentar um côvado à sua estatura?") A Rainha, contudo, aceita esses processos — o amor, o medo e todos os outros opostos que despertam tais sentimentos: vida e morte, prazer e dor, bem e mal. Ela sabe que, para ser feliz, o homem precisa aceitar todos os aspectos da vida e que, se deseja ver o deus dentro de si, não pode negar o demônio. "O demônio", diz o aforismo hermético, "é *deus inversus*" — o demônio é um deus de cabeça para baixo. Portanto, a Rainha representa essa aceitação e esse amor espiritual que, tal como o Seu sol, Deus "faz brilhar tanto sobre os justos quanto sobre os injustos". Contudo, essa aceitação ainda é incompleta, pois a Rainha representa apenas o aspecto feminino ou passivo da aceitação. A união e harmonia plenas com a vida, que é o objetivo de todos esses quatro caminhos, não se resumem a um estado quieto de desapego espiritual no qual o homem simplesmente permite que a vida o domine. Isso é, de fato, um passo nessa direção, mas a própria ideia de deixar a vida viver você, de se submeter ao seu destino, à vontade de Deus, ou como quer que se chame, ainda implica uma distinção entre você e a vida, a natureza ou Deus.
+
+Quando essa distinção é superada, deixa de fazer sentido falar em ser governado pela vida e pelo destino, ou em governar a própria vida e o próprio destino; o problema do destino ou do livre-arbítrio desaparece, pois quem governa e quem é governado tornam-se um só, e já não se sabe se você está vivendo a vida ou se a vida está vivendo você. É como se dois dançarinos dançassem juntos em tamanha sintonia que a condução de um e a resposta do outro fossem um só movimento, como se ação e passividade se tornassem um único ato. Em nossa representação, isso é simbolizado pelo Rei. Assim como os Valetes, os Reis empunham espadas e machados; Na verdade, os Reis são Patifes, mas com esta diferença: os Patifes são compelidos a serem Patifes e não podem se controlar, enquanto os Reis são livres para serem Patifes. Essa é a distinção entre o indivíduo que é moral (lutando contra o lado sombrio da existência) por medo do mal, e aquele que é moral por saber que possui total liberdade para ser imoral. No estágio da Rainha, descobrimos nossa liberdade de ser morais, em vez de agirmos por compulsão. Pois, ao perceber que você é livre para ser tão mau quanto desejar, acabará achando essa ideia bastante tediosa.
+
+Assim, na Rainha e no Rei, temos o casal real livre, símbolos da liberdade espiritual – a liberdade de amar e de temer, de lutar e de ceder, de resistir e de aceitar e – sim – de ser livre e de ser compelido, pois a liberdade não é absolutamente livre a menos que também seja livre para ser limitada! A combinação de ambos é representada pelo Ás, símbolo da união entre o indivíduo e a vida, nascida dessa aceitação plena da existência. Aqui, os quatro caminhos se encontram, mas um espaço vazio e incômodo permanece no centro da cruz; algo parece faltar para unir toda a figura — talvez para torná-la sagrada? Reduzimos a multiplicidade, representada pelo 2, à Unidade, representada pelo Ás; contudo, surge a questão budista: "Quando a multiplicidade é reduzida à Unidade, a que deve ser reduzida a própria Unidade?" Pois, tal como a figura se apresenta, parece haver uma diferença entre os muitos e o Um, que ao percorrer o caminho do 2 ao Ás você adquiriu algo que não possuía antes. A espiritualidade, contudo, não é algo que se adquire; ela é apenas realizada, uma vez que a união com a vida é algo que já possuímos o tempo todo, ainda que não tenhamos consciência disso. Nossa aparente perda de união no mundo civilizado e autoconsciente é apenas aparente, algo que ocorre apenas no Tempo, mas não na Eternidade. Sob a perspectiva da Eternidade, cada etapa do caminho é, simultaneamente, começo, fim e meio; não há vinda nem partida, ganho nem perda, ignorância nem iluminação.
+
+O que devemos colocar no centro? Acho que esquecemos uma carta — aquela que geralmente deixamos na caixa. Que tal o Coringa?
+
+Um símbolo profano? De jeito nenhum. A graça de tudo isso é que, onde quer que estejamos nos caminhos, na verdade estamos no Objetivo - só que não sabemos disso. É como procurar as chaves pela casa toda, apenas para descobrir que você as está segurando na própria mão; diante disso, você se senta e ri de si mesmo.
+
+Mas o Coringa é um elemento central apropriado por outro motivo: nos jogos, ele pode representar qualquer outra carta do baralho. Da mesma forma, nesta figura, ele é o 2, o Ás e tudo o que há entre eles — Alfa e Ômega, o começo e o fim... o primeiro e o último.
+
+De fato, como disse Chesterton, existe uma conexão mais profunda entre o "cósmico" e o "cômico" do que a mera semelhança entre as palavras!
+
+---
+
+<details>
+  <summary>Tags e outras nerdices</summary>
+  
+  ### Dados de Arquivo
+  - **Formato do Material:** Trecho de livro
+  - **Autor:** **Alan Watts**
+  - **Idioma Original:** Inglês
+
+<sub>💬 *Gostaria de ver um texto específico traduzido ou catalogado por aqui? Pedidos de tradução e buscas de fontes estão sempre abertos! Envie sua sugestão no meu [Ask Box (Cyprian's Cafe)](https://cyprianscafe.tumblr.com/askme).*</sub>   
+<sub>📧 *Se você quiser ler este texto no idioma original, ou qualquer outro texto de meus repositórios, arquivos ou blogs, envie um e-mail para: contatocyprianscafe@gmail.com*</sub>
+  
+</details>
