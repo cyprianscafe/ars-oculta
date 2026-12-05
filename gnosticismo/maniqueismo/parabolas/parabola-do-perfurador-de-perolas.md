@@ -1,0 +1,19 @@
+<h1 align="center">✧ Parábola do perfurador de pérolas ✧</h1>
+
+<p align="center"><sub>Um texto maniqueísta em sogdiano.</sub></p>
+
+Um comerciante possuía muitas pedras preciosas. Com o objetivo de perfurá-las, contratou um homem por cem moedas de ouro ao dia e levou-o à sua residência. Quando ele (o empregado) se sentou, havia um alaúde ali por acaso, e o trabalhador olhou para ele. Quando o mercador lhe perguntou se sabia tocar alaúde, ele respondeu: "Sim, muito bem". Pois era hábil nessa arte. Ele (o comerciante) disse: "Então leve-o." Ele (o empregado) pegou a caixa e tocou belas melodias de maneira correta para o comerciante durante todo o dia, deixando a caixa de joias aberta e marcando o ritmo com a mão, balançando a cabeça com grande alegria. Ao anoitecer, o trabalhador disse ao comerciante: "Pague-me o que me é devido". Quando o outro perguntou: "Você fez alguma coisa para merecer um salário?", ele respondeu: "Você me contratou e eu fiz o que você me mandou fazer." O homem insistiu, até que recebeu as cem moedas de ouro, sem qualquer desconto, enquanto as pedras preciosas permaneceram intactas, sem serem perfuradas.
+
+... Houve um desentendimento que não pôde ser resolvido. Então, no dia seguinte, eles compareceram perante um juiz para serem julgados. O proprietário das pérolas declarou: "Meu senhor, quando este homem me viu perto do bazar, perguntou-me: 'Ei, que tipo de trabalho você sabe fazer?'. Respondi: 'Senhor, qualquer tarefa que o senhor me ordenar, eu sou capaz de realizar'. Ao levar-me para sua casa, ele ordenou que eu tocasse alaúde. Assim, até o anoitecer, permaneci tocando alaúde, conforme a vontade dele". O juiz proferiu a seguinte sentença: "Você contratou este homem para realizar um trabalho; por que, então, não lhe ordenou que furasse as pérolas? Por que, em vez disso, exigiu que ele tocasse alaúde? O pagamento devido a este homem deverá ser feito integralmente. Se, futuramente, houver pérolas a serem furadas, entregue-lhe mais cem dinares de ouro, e ele as furará em outra ocasião". Assim, sentindo-se compelido, o proprietário das pérolas pagou os cem dinares de ouro; suas pérolas permaneceram sem furos, reservadas para outro dia, enquanto ele próprio ficou tomado por vergonha e arrependimento.
+
+Os sábios oferecem esta explicação alegórica: aquele homem que compreendia todas as artes e ofícios representa o corpo... O perfurador de pérolas é o corpo. Os cem denários representam uma vida de cem anos. O dono das pérolas é a alma, e a perfuração das pérolas representa a piedade.
+
+(_Kephalaion_)
+
+Aquele é um *dèndàr* (eleito) justo, que salva muitas pessoas do Inferno e as coloca no caminho para o Paraíso. E agora eu vos ordeno, ouvintes, que enquanto houver forças em vossos corpos, vos esforceis pela salvação de vossas almas. Guardem em mente minhas instruções e minhas palavras, o Caminho Reto e o Verdadeiro Modelo que lhes mostrei, ou seja, a Sagrada Religião. Segui esse Modelo, para que possais unir-vos a mim na vida eterna.
+
+Diante disso, todos os Ouvintes encheram-se de grande alegria e felicidade por causa das palavras divinas e das instruções inestimáveis ​​que ouviram do Apóstolo, o Senhor Mar Mani. Prestaram uma homenagem profunda e receberam...
+
+Subtítulo: Dividir o dia em três partes.
+
+E novamente o Apóstolo, o Senhor Mar Mani, falou assim: "A pessoa sábia e amorosa (o ouvinte) deve dividir o dia em três partes. A primeira parte deve ser dedicada ao serviço dos reis e senhores, para que estejam contentes, para que sua majestade não seja infringida e para que não comecem a discutir e a tramar. A segunda, à busca de assuntos mundanos, ao cultivo e à semeadura, às concessões e legados, à compra e venda, para que a casa seja mantida, a esposa e os filhos não passem por dificuldades e que parentes, amigos e benfeitores possam ser atendidos..."
