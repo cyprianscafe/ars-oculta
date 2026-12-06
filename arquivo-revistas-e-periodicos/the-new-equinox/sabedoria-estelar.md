@@ -1,3 +1,5 @@
+#### Este artigo é ridículo, está repleto de erros e só foi mantido aqui para fins históricos e de arquivamento. Escrevi um texto de verificação de fatos a respeito, analisando-o linha por linha (e ficando, aos poucos, louquinha). [Leia aqui](https://github.com/cyprianscafe/cyprianscafe/blob/main/fact-check/ficando-putassa-com-a-sabedoria-estelar.md).
+
 <h1 align="center">✧ Sabedoria Estelar ✧</h1>
 
 O antigo culto à Ursa Maior encontra reflexos em muitas culturas, assim como o motivo do "Centro do Mundo" — representado pela Estrela Polar. É necessário um bom nível de conhecimento astronômico para acompanhar a trajetória das tradições ligadas às estrelas. Escrevemos este capítulo para ajudar o leitor a superar, em certa medida, esse obstáculo. A Ursa Maior e diversas outras estrelas e constelações não zodiacais surgirão ao longo desta seção; procurarei esclarecer quaisquer pontos obscuros à medida que surgirem.
