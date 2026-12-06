@@ -65,6 +65,7 @@ Esta revolução é o segredo final e absoluto do tarot e de todas as Ciências 
   
   ### Dados de Arquivo
   - **Formato do Material:** Artigo
+  - **Período Histórico:** 1987
   - **Autor:** **Rafał T. Prinke**
   - **Idioma Original:** Inglês
   - **Região:** Polônia
