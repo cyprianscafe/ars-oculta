@@ -6,7 +6,7 @@
 > Hermes, governante do mundo, habitante do coração, círculo da lua,   
 Redondo e quadrado, inventor das palavras da língua,    
 Submisso à justiça, trajado com a clâmide, calçado com sandálias aladas,    
-Guardião da língua de múltiplos sons, profeta para os mortais.
+Guardião da língua de múltiplos sons, profeta para os mortais.    
 > <sub>—**Magic Papyrus**</sub>
 
 ---
